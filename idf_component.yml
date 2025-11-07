@@ -1,0 +1,12 @@
+description: "ESP-IDF Simple OneWire Service"
+version: "1.0.0"
+url: "https://github.com/redarflap/uartService"
+license: "MIT"
+
+
+dependencies:
+  espressif/onewire_bus: "^1.0.1"
+  espressif/ds18b20: "^0.1.0"
+  idf:
+    version: ">=4.1.0"
+ 
